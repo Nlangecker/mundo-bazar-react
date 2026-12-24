@@ -1,16 +1,44 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Mundo Bazar
 
-Currently, two official plugins are available:
+## Descripción
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Mundo Bazar es un proyecto de e-commerce desarrollado con React, orientado a la comercialización de productos de bazar, hogar y cocina.
 
-## React Compiler
+El objetivo es construir una tienda online moderna, intuitiva y adaptable a diferentes dispositivos, ofreciendo una experiencia de compra sencilla y organizada.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Este proyecto se desarrolla como parte del curso de React JS de Coderhouse.
 
-## Expanding the ESLint configuration
+## Tecnologías utilizadas
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React
+- JavaScript
+- JSX
+- HTML5
+- CSS3
+- Vite
+- Node.js
+- npm
+- Git y GitHub
+
+## Instalación y ejecución
+
+Para instalar las dependencias del proyecto, ejecutar:
+
+```bash
+npm install
+```
+
+Para iniciar el servidor de desarrollo, ejecutar:
+
+```bash
+npm run dev
+```
+
+Abrir en el navegador la dirección indicada por Vite.
+
+## Estado del proyecto
+
+Actualmente, el proyecto se encuentra en su primera etapa de desarrollo, correspondiente a la creación, configuración y organización de la estructura inicial del e-commerce.
+
+Las funcionalidades se incorporarán progresivamente durante las próximas preentregas.
